@@ -1,0 +1,27 @@
+================================
+       LINUX HEALTH CHECK
+================================
+Date: Mon Dec 14 18:22:18 UTC 2026
+User: shetty
+Hostname: DESKTOP-H1LILCE
+Uptime: up 10 minutes
+
+---------- CPU ----------
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+
+---------- MEMORY ----------
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       611Mi       7.2Gi       3.0Mi       199Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+---------- DISK ----------
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  5.2G  951G   1% /
+
+---------- TOP 5 RUNNING PROCESSES ----------
+    PID COMMAND         %CPU %MEM
+      1 systemd          0.0  0.1
+     56 systemd-journal  0.0  0.2
+    221 wsl-pro-service  0.0  0.2
+    251 unattended-upgr  0.0  0.2
+    106 systemd-udevd    0.0  0.0
